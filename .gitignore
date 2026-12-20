@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Dataset (not included)
+*.csv
+
+# Editor
+.vscode/
